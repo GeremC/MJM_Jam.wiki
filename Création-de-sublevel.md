@@ -17,3 +17,17 @@ Il est idéal sur un Level d'avoir au moins un sublevel pour les lights. Dans vo
 3. Sélectionner _Empty_
 
 4. Le nommer puis le ranger au bon endroit.
+
+## Comment les utiliser ?
+
+ - Double cliquer sur un sublevel pour l'éditer
+    > Il s'affichera en gras!
+ - Ajouter les éléments
+
+### Changer des éléments de level
+ 1. Se placer dans le sublevel contenant les éléments
+ 2. Sélectionner les éléments
+ 3. Clic droit sur le level de destination
+ 4. 
+<img width="390" height="615" alt="image" src="https://github.com/user-attachments/assets/954403f8-db9d-4adc-aeec-c2f94bb28674" />
+ > Ne pas hésiter à tester tous les boutons !
