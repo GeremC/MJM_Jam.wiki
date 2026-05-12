@@ -20,4 +20,5 @@ Il est idéal sur un Level d'avoir au moins un sublevel pour les lights. Dans vo
 
 ## Comment les utiliser ?
 
- - Double cliquer sur un sub
+ - Double cliquer sur un sublevel pour le sélectionner et ajouter les nouvraux éléments dans celui-ci.
+ - Pour changer un élément de sublevel, se placer dans le sublevel de départ, sélectionner les éléments, clic droit sur le sublevel d'arrivée, puis `Move Selected Actors To Level`
