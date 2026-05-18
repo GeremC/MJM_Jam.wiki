@@ -50,9 +50,6 @@ Sauvegardez dans Unreal.
 git status
 ```
 
-> [!NOTE]
-> Interface de GitKraken
-
 ### D) Ajouter les changements au commit (local)
 
 Tout ajouter :
